@@ -12,10 +12,17 @@ A DevOps role bridges development and operations, focusing on automating and str
 * _[Security (DevSecOps)]_: Integrating security checks and vulnerability assessments early in the pipeline. 
 * _Collaboration_: Acting as a liaison between development, operations, and other teams for seamless change implementation.
 
-**Lifecycle of Devops:**
+**What is The DevOps Lifecycle?**
+The DevOps lifecycle encapsulates the comprehensive journey that software applications undergo, from their initial development stages to deployment and ongoing maintenance. It is a holistic approach to software delivery that breaks down traditional silos between development and operations teams, fostering collaboration and automation across various phases.
 
-<img width="297" height="170" alt="image" src="https://github.com/user-attachments/assets/41bead4d-3ac5-4883-ab28-a6e0c64066a9" />[image1](https://www.moontechnolabs.com/blog/devops-lifecycle/)
-<img width="230" height="219" alt="image" src="https://github.com/user-attachments/assets/6f419ec8-b3a3-49a5-9712-598f2e516684" />[image2](https://www.researchgate.net/figure/Continuity-in-the-DevOps-Lifecycle_fig1_347977513)
+**Here are the advantages of adopting the DevOps lifecycle:**
 
+* > 1. * Faster time-to-market
+* > 1. * Enhanced product quality
+* > 1. * Improved customer satisfaction
+* > 1. * Cost reduction
+* > 1. * High scalability
+* > 1. * Continuous monitoring
+* > 1. * Compliance and security
 
  
