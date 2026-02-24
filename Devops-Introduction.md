@@ -12,11 +12,10 @@ A DevOps role bridges development and operations, focusing on automating and str
 * _[Security (DevSecOps)]_: Integrating security checks and vulnerability assessments early in the pipeline. 
 * _Collaboration_: Acting as a liaison between development, operations, and other teams for seamless change implementation.
 
-# [Lifecycle of Devops]:
+**Lifecycle of Devops:**
 
-
-<img width="297" height="170" alt="image" src="https://github.com/user-attachments/assets/41bead4d-3ac5-4883-ab28-a6e0c64066a9" />
-<img width="230" height="219" alt="image" src="https://github.com/user-attachments/assets/6f419ec8-b3a3-49a5-9712-598f2e516684" />
+<img width="297" height="170" alt="image" src="https://github.com/user-attachments/assets/41bead4d-3ac5-4883-ab28-a6e0c64066a9" />[image1](https://www.moontechnolabs.com/blog/devops-lifecycle/)
+<img width="230" height="219" alt="image" src="https://github.com/user-attachments/assets/6f419ec8-b3a3-49a5-9712-598f2e516684" />[image2](https://www.researchgate.net/figure/Continuity-in-the-DevOps-Lifecycle_fig1_347977513)
 
 
  
